@@ -1,4 +1,4 @@
-# SQL - Rename Table
+
 In SQL, you can rename a table using the `ALTER TABLE` statement, but the syntax for renaming tables can vary between different database management systems. Below are examples for some common database systems:
 
 1. **MySQL and MariaDB:**
