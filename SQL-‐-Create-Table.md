@@ -1,4 +1,4 @@
-# SQL - Create Table
+
 To create a table in SQL, you can use the `CREATE TABLE` statement. This statement allows you to define the table's structure, including the column names, data types, constraints, and more. Here's the basic syntax for creating a table:
 
 ```sql
