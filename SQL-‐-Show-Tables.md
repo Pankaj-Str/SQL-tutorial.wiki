@@ -1,4 +1,4 @@
-# SQL - Show Tables
+
 
 To display a list of tables in a SQL database, you can use a database-specific command. The command may vary depending on the database management system you are using. Here are examples for some popular database systems:
 
